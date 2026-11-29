@@ -1,0 +1,217 @@
+/* =========================================================
+   PhysCalc — Спокойная новогодняя тема (Хвоя, Рубин, Золото)
+   ========================================================= */
+
+/* --- Светлая тема: тёплый зимний снег --- */
+body {
+  background-color: #f7f5f0 !important;
+  background-image:
+    radial-gradient(circle at 10% 0%, rgba(217, 119, 6, 0.08), transparent 40%),
+    radial-gradient(circle at 90% 0%, rgba(5, 150, 105, 0.08), transparent 42%),
+    linear-gradient(180deg, #fbf9f5 0%, #f4f6f4 100%) !important;
+  background-attachment: fixed;
+}
+
+/* --- Тёмная тема: новогодняя ночь у ёлки --- */
+.dark body {
+  background-color: #081210 !important;
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.11), transparent 44%),
+    radial-gradient(circle at 85% 0%, rgba(16, 185, 129, 0.12), transparent 44%),
+    linear-gradient(180deg, #071210 0%, #0b1815 55%, #091113 100%) !important;
+  background-attachment: fixed;
+}
+
+/* --- Шапка --- */
+header {
+  background: rgba(255, 253, 250, 0.9) !important;
+  border-bottom-color: rgba(217, 119, 6, 0.2) !important;
+  box-shadow: 0 2px 16px -4px rgba(15, 23, 42, 0.06) !important;
+  overflow: visible !important;
+}
+
+.dark header {
+  background: rgba(10, 22, 19, 0.9) !important;
+  border-bottom-color: rgba(251, 191, 36, 0.18) !important;
+  box-shadow: 0 4px 20px -4px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* --- Карточки --- */
+main > div > div.rounded-2xl,
+main section.rounded-2xl,
+.tabs-nav {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(214, 211, 200, 0.7) !important;
+  box-shadow: 0 6px 24px -10px rgba(15, 42, 34, 0.08) !important;
+}
+
+.dark main > div > div.rounded-2xl,
+.dark main section.rounded-2xl,
+.dark .tabs-nav {
+  background-color: rgba(14, 27, 24, 0.86) !important;
+  border-color: rgba(52, 211, 153, 0.14) !important;
+  box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* --- Новогодний рубиновый логотип + шапочка --- */
+.ny-logo-box {
+  position: relative !important;
+  overflow: visible !important;
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%) !important;
+  box-shadow: 0 4px 14px -2px rgba(185, 28, 28, 0.4), inset 0 1px 0 rgba(254, 226, 226, 0.3) !important;
+}
+
+.ny-santa-hat {
+  position: absolute;
+  top: -11px;
+  left: -7px;
+  width: 27px;
+  height: 22px;
+  transform: rotate(-16deg);
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 1.5px 2px rgba(0, 0, 0, 0.2));
+}
+
+/* --- Главные кнопки (хвойно-изумрудный градиент с тёплым оттенком) --- */
+header a.bg-gradient-to-r,
+#calculate-direct-btn,
+#calculate-indirect-btn {
+  background-image: linear-gradient(135deg, #047857 0%, #065f46 100%) !important;
+  box-shadow: 0 4px 14px -3px rgba(4, 120, 87, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+}
+
+header a.bg-gradient-to-r:hover,
+#calculate-direct-btn:hover,
+#calculate-indirect-btn:hover {
+  background-image: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+}
+
+/* Активные вкладки */
+.tab-btn.active,
+.quick-tab.active {
+  background: #047857 !important;
+  color: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(4, 120, 87, 0.28) !important;
+}
+
+.quick-tab:hover:not(.active) {
+  background: rgba(5, 150, 105, 0.1) !important;
+  color: #047857 !important;
+}
+.dark .quick-tab:hover:not(.active) {
+  color: #6ee7b7 !important;
+}
+
+/* Клавиши быстрой панели */
+.qk:hover {
+  border-color: #d97706 !important;
+  color: #047857 !important;
+  box-shadow: 0 3px 8px rgba(217, 119, 6, 0.12) !important;
+}
+.dark .qk {
+  background: rgba(18, 34, 30, 0.9) !important;
+  border-color: rgba(52, 211, 153, 0.18) !important;
+}
+.dark .qk:hover {
+  border-color: #f59e0b !important;
+  color: #fcd34d !important;
+}
+
+/* --- Карточка результата: благородная хвоя + золото --- */
+#resultBox:not([class*="bg-red-"]),
+.final-result-card {
+  background-image:
+    radial-gradient(circle at 95% 8%, rgba(245, 158, 11, 0.18), transparent 46%),
+    linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(254, 243, 199, 0.35) 100%) !important;
+  border-color: rgba(217, 119, 6, 0.32) !important;
+}
+
+.dark #resultBox:not([class*="bg-red-"]),
+.dark .final-result-card {
+  background-image:
+    radial-gradient(circle at 95% 8%, rgba(251, 191, 36, 0.14), transparent 48%),
+    linear-gradient(135deg, rgba(6, 78, 59, 0.5) 0%, rgba(14, 27, 24, 0.92) 100%) !important;
+  border-color: rgba(251, 191, 36, 0.25) !important;
+}
+
+/* Кнопка копирования ответа */
+#copyResultBtn,
+#copy-direct-btn,
+#copy-indirect-btn {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+}
+#copyResultBtn:hover,
+#copy-direct-btn:hover,
+#copy-indirect-btn:hover {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+/* --- Тонкая минималистичная гирлянда под шапкой --- */
+#ny-garland {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% - 1px);
+  height: 22px;
+  pointer-events: none;
+  z-index: 25;
+  overflow: hidden;
+  transition: opacity 0.35s ease;
+}
+
+.ny-wire {
+  fill: none;
+  stroke: rgba(120, 113, 108, 0.35);
+  stroke-width: 1.1;
+}
+
+.dark .ny-wire {
+  stroke: rgba(251, 191, 36, 0.22);
+}
+
+.ny-light {
+  animation: ny-glow 4.2s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes ny-glow {
+  0%, 100% { opacity: 0.95; }
+  50%      { opacity: 0.42; }
+}
+
+/* --- Тихий снегопад --- */
+#ny-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 40;
+  transition: opacity 0.35s ease;
+}
+
+/* Состояние «выключено» */
+.ny-off #ny-garland,
+.ny-off #ny-snow-canvas {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Кнопка снежинки в шапке */
+#ny-toggle-btn.ny-active {
+  color: #b45309 !important;
+  background-color: rgba(254, 243, 199, 0.75) !important;
+  border-color: rgba(245, 158, 11, 0.4) !important;
+}
+
+.dark #ny-toggle-btn.ny-active {
+  color: #fcd34d !important;
+  background-color: rgba(245, 158, 11, 0.14) !important;
+  border-color: rgba(251, 191, 36, 0.3) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-light { animation: none !important; }
+  #ny-snow-canvas { display: none !important; }
+}
