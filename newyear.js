@@ -4,7 +4,6 @@
   let enabled = localStorage.getItem(KEY) !== 'off';
   let animId = null;
 
-  /* 1. Шапочка на логотип и кнопка-переключатель ❄️ */
   function decorateHeader() {
     const header = document.querySelector('header');
     if (!header) return;
@@ -47,7 +46,6 @@
     }
   }
 
-  /* 2. Тонкая аккуратная гирлянда */
   function buildGarland() {
     const header = document.querySelector('header');
     if (!header) return;
@@ -91,7 +89,6 @@
     `;
   }
 
-  /* 3. Мягкий спокойный снег */
   let canvas, ctx, flakes = [];
 
   function initCanvas() {
