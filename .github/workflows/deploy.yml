@@ -1,4 +1,4 @@
-name: Deploy Tailwind Site to GitHub Pages
+name: Deploy Static Site to GitHub Pages
 
 on:
   push:
@@ -22,17 +22,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Install Tailwind CLI
-        run: npm install -D tailwindcss @tailwindcss/cli
-
-      - name: Build Tailwind CSS
-        run: npx @tailwindcss/cli -i ./src/input.css -o ./output.css --minify
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
