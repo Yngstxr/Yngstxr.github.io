@@ -1,17 +1,17 @@
-const CACHE_NAME = 'physcalc-v1.0.31'; 
+const CACHE_NAME = 'physcalc-v1.0.32'; 
 const ASSETS = [
   './',
   './index.html',
   './index2.html',
   './app.js',
-  './ newyear.js',
-  './ newyear.css',
+  './styles.css',
+  './newyear.js',
+  './newyear.css',
   './manifest.json',
   './icon-128.png',
   './icon-192.png',
   './icon-256.png',
   './icon-512.png',
-  'https://cdn.tailwindcss.com',
   'https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css',
   'https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js'
 ];
@@ -44,7 +44,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  if (url.hostname === 'cdn.tailwindcss.com' || url.hostname === 'cdn.jsdelivr.net') {
+  if (url.hostname === 'cdn.jsdelivr.net') {
     e.respondWith(
       caches.match(e.request).then((cachedResponse) => {
         if (cachedResponse) return cachedResponse; 
